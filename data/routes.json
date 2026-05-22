@@ -1,0 +1,1460 @@
+{
+  "metadata": {
+    "name": "Catalunya Route Planning Dataset for A* and CSP",
+    "description": "Educational dataset for search and constraint-satisfaction exercises. Distances and durations are approximate/illustrative; toll fees and risk categories are pedagogical values, not official data.",
+    "distance_unit": "meters",
+    "duration_unit": "seconds",
+    "toll_fee_unit": "EUR",
+    "risk_values": [
+      "low",
+      "medium",
+      "high"
+    ],
+    "directed": true
+  },
+  "cities": [
+    {
+      "name": "Barcelona",
+      "address": "Barcelona, Spain",
+      "country": "ES",
+      "latitude": 41.3850639,
+      "longitude": 2.1734035
+    },
+    {
+      "name": "Granollers",
+      "address": "Granollers, Barcelona, Spain",
+      "country": "ES",
+      "latitude": 41.60619270000001,
+      "longitude": 2.2870889
+    },
+    {
+      "name": "L'Hospitalet de Llobregat",
+      "address": "L'Hospitalet de Llobregat, Barcelona, Spain",
+      "country": "ES",
+      "latitude": 41.3661865,
+      "longitude": 2.1164942
+    },
+    {
+      "name": "Mataró",
+      "address": "Mataró, Barcelona, Spain",
+      "country": "ES",
+      "latitude": 41.5381124,
+      "longitude": 2.4447406
+    },
+    {
+      "name": "Vic",
+      "address": "08500 Vic, Barcelona, Spain",
+      "country": "ES",
+      "latitude": 41.9304373,
+      "longitude": 2.2544335
+    },
+    {
+      "name": "Palamós",
+      "address": "Palamós, Girona, Spain",
+      "country": "ES",
+      "latitude": 41.8505066,
+      "longitude": 3.1298161
+    },
+    {
+      "name": "Tremp",
+      "address": "25620 Tremp, Lleida, Spain",
+      "country": "ES",
+      "latitude": 42.1669147,
+      "longitude": 0.8949296
+    },
+    {
+      "name": "Sort",
+      "address": "Sort, Lleida, Spain",
+      "country": "ES",
+      "latitude": 42.43785039999999,
+      "longitude": 1.0873551
+    },
+    {
+      "name": "Reus",
+      "address": "Reus, Tarragona, Spain",
+      "country": "ES",
+      "latitude": 41.1498259,
+      "longitude": 1.1055321
+    },
+    {
+      "name": "Blanes",
+      "address": "17300 Blanes, Girona, Spain",
+      "country": "ES",
+      "latitude": 41.6759954,
+      "longitude": 2.7902289
+    },
+    {
+      "name": "Girona",
+      "address": "Girona, Spain",
+      "country": "ES",
+      "latitude": 41.9794005,
+      "longitude": 2.8214264
+    },
+    {
+      "name": "Figueres",
+      "address": "Figueres, Girona, Spain",
+      "country": "ES",
+      "latitude": 42.2655066,
+      "longitude": 2.9581046
+    },
+    {
+      "name": "Olot",
+      "address": "Olot, Girona, Spain",
+      "country": "ES",
+      "latitude": 42.1826307,
+      "longitude": 2.4881006
+    },
+    {
+      "name": "Manresa",
+      "address": "Manresa, Barcelona, Spain",
+      "country": "ES",
+      "latitude": 41.7281866,
+      "longitude": 1.8230412
+    },
+    {
+      "name": "Sabadell",
+      "address": "Sabadell, Barcelona, Spain",
+      "country": "ES",
+      "latitude": 41.5462745,
+      "longitude": 2.1086131
+    },
+    {
+      "name": "Terrassa",
+      "address": "Terrassa, Barcelona, Spain",
+      "country": "ES",
+      "latitude": 41.563211,
+      "longitude": 2.0088747
+    },
+    {
+      "name": "Igualada",
+      "address": "Igualada, Barcelona, Spain",
+      "country": "ES",
+      "latitude": 41.57879,
+      "longitude": 1.617221
+    },
+    {
+      "name": "Lleida",
+      "address": "Lleida, Spain",
+      "country": "ES",
+      "latitude": 41.6175899,
+      "longitude": 0.6200146
+    },
+    {
+      "name": "Tarragona",
+      "address": "Tarragona, Spain",
+      "country": "ES",
+      "latitude": 41.1188827,
+      "longitude": 1.2444909
+    },
+    {
+      "name": "Tortosa",
+      "address": "Tortosa, Tarragona, Spain",
+      "country": "ES",
+      "latitude": 40.812392,
+      "longitude": 0.5214423
+    },
+    {
+      "name": "La Seu d'Urgell",
+      "address": "La Seu d'Urgell, Lleida, Spain",
+      "country": "ES",
+      "latitude": 42.3583944,
+      "longitude": 1.4617125
+    },
+    {
+      "name": "Berga",
+      "address": "Berga, Barcelona, Spain",
+      "country": "ES",
+      "latitude": 42.101019,
+      "longitude": 1.843906
+    }
+  ],
+  "connections": [
+    {
+      "from": "Barcelona",
+      "to": "Granollers",
+      "distance": 32244,
+      "duration": 2302,
+      "toll_fee_eur": 0.0,
+      "risk": "low",
+      "road_type": "urban"
+    },
+    {
+      "from": "Barcelona",
+      "to": "L'Hospitalet de Llobregat",
+      "distance": 8369,
+      "duration": 1478,
+      "toll_fee_eur": 0.0,
+      "risk": "low",
+      "road_type": "urban"
+    },
+    {
+      "from": "Barcelona",
+      "to": "Mataró",
+      "distance": 32157,
+      "duration": 2313,
+      "toll_fee_eur": 0.0,
+      "risk": "low",
+      "road_type": "coastal"
+    },
+    {
+      "from": "Barcelona",
+      "to": "Vic",
+      "distance": 71048,
+      "duration": 3798,
+      "toll_fee_eur": 0.0,
+      "risk": "low",
+      "road_type": "regional"
+    },
+    {
+      "from": "Barcelona",
+      "to": "Palamós",
+      "distance": 117897,
+      "duration": 5281,
+      "toll_fee_eur": 6.2,
+      "risk": "medium",
+      "road_type": "coastal"
+    },
+    {
+      "from": "Granollers",
+      "to": "Barcelona",
+      "distance": 33991,
+      "duration": 2234,
+      "toll_fee_eur": 0.0,
+      "risk": "low",
+      "road_type": "urban"
+    },
+    {
+      "from": "Granollers",
+      "to": "Mataró",
+      "distance": 19539,
+      "duration": 1683,
+      "toll_fee_eur": 0.0,
+      "risk": "low",
+      "road_type": "coastal"
+    },
+    {
+      "from": "Granollers",
+      "to": "Vic",
+      "distance": 44401,
+      "duration": 2308,
+      "toll_fee_eur": 0.0,
+      "risk": "low",
+      "road_type": "regional"
+    },
+    {
+      "from": "Granollers",
+      "to": "Palamós",
+      "distance": 90158,
+      "duration": 3971,
+      "toll_fee_eur": 2.75,
+      "risk": "medium",
+      "road_type": "coastal"
+    },
+    {
+      "from": "L'Hospitalet de Llobregat",
+      "to": "Barcelona",
+      "distance": 11004,
+      "duration": 1483,
+      "toll_fee_eur": 0.0,
+      "risk": "low",
+      "road_type": "urban"
+    },
+    {
+      "from": "L'Hospitalet de Llobregat",
+      "to": "Granollers",
+      "distance": 37873,
+      "duration": 2416,
+      "toll_fee_eur": 0.0,
+      "risk": "low",
+      "road_type": "urban"
+    },
+    {
+      "from": "L'Hospitalet de Llobregat",
+      "to": "Mataró",
+      "distance": 41273,
+      "duration": 2614,
+      "toll_fee_eur": 0.0,
+      "risk": "low",
+      "road_type": "coastal"
+    },
+    {
+      "from": "L'Hospitalet de Llobregat",
+      "to": "Vic",
+      "distance": 76677,
+      "duration": 3912,
+      "toll_fee_eur": 0.0,
+      "risk": "low",
+      "road_type": "regional"
+    },
+    {
+      "from": "L'Hospitalet de Llobregat",
+      "to": "Palamós",
+      "distance": 123527,
+      "duration": 5394,
+      "toll_fee_eur": 2.75,
+      "risk": "medium",
+      "road_type": "coastal"
+    },
+    {
+      "from": "L'Hospitalet de Llobregat",
+      "to": "Blanes",
+      "distance": 80415,
+      "duration": 3942,
+      "toll_fee_eur": 2.75,
+      "risk": "medium",
+      "road_type": "coastal"
+    },
+    {
+      "from": "Barcelona",
+      "to": "Blanes",
+      "distance": 71298,
+      "duration": 3641,
+      "toll_fee_eur": 4.5,
+      "risk": "medium",
+      "road_type": "coastal"
+    },
+    {
+      "from": "Granollers",
+      "to": "Blanes",
+      "distance": 56232,
+      "duration": 2859,
+      "toll_fee_eur": 2.75,
+      "risk": "low",
+      "road_type": "coastal"
+    },
+    {
+      "from": "Mataró",
+      "to": "Barcelona",
+      "distance": 34059,
+      "duration": 2192,
+      "toll_fee_eur": 0.0,
+      "risk": "low",
+      "road_type": "coastal"
+    },
+    {
+      "from": "Mataró",
+      "to": "Granollers",
+      "distance": 23875,
+      "duration": 1557,
+      "toll_fee_eur": 0.0,
+      "risk": "low",
+      "road_type": "coastal"
+    },
+    {
+      "from": "Mataró",
+      "to": "L'Hospitalet de Llobregat",
+      "distance": 40625,
+      "duration": 2467,
+      "toll_fee_eur": 0.0,
+      "risk": "low",
+      "road_type": "coastal"
+    },
+    {
+      "from": "Mataró",
+      "to": "Vic",
+      "distance": 65213,
+      "duration": 3282,
+      "toll_fee_eur": 2.75,
+      "risk": "low",
+      "road_type": "coastal"
+    },
+    {
+      "from": "Mataró",
+      "to": "Palamós",
+      "distance": 87639,
+      "duration": 4029,
+      "toll_fee_eur": 2.75,
+      "risk": "medium",
+      "road_type": "coastal"
+    },
+    {
+      "from": "Vic",
+      "to": "Barcelona",
+      "distance": 72554,
+      "duration": 3833,
+      "toll_fee_eur": 0.0,
+      "risk": "low",
+      "road_type": "regional"
+    },
+    {
+      "from": "Vic",
+      "to": "Granollers",
+      "distance": 44843,
+      "duration": 2448,
+      "toll_fee_eur": 0.0,
+      "risk": "low",
+      "road_type": "regional"
+    },
+    {
+      "from": "Vic",
+      "to": "L'Hospitalet de Llobregat",
+      "distance": 75447,
+      "duration": 3927,
+      "toll_fee_eur": 0.0,
+      "risk": "low",
+      "road_type": "regional"
+    },
+    {
+      "from": "Vic",
+      "to": "Mataró",
+      "distance": 60253,
+      "duration": 3507,
+      "toll_fee_eur": 2.75,
+      "risk": "low",
+      "road_type": "coastal"
+    },
+    {
+      "from": "Vic",
+      "to": "Palamós",
+      "distance": 104205,
+      "duration": 4461,
+      "toll_fee_eur": 2.75,
+      "risk": "medium",
+      "road_type": "coastal"
+    },
+    {
+      "from": "Vic",
+      "to": "Tremp",
+      "distance": 171704,
+      "duration": 7850,
+      "toll_fee_eur": 1.5,
+      "risk": "high",
+      "road_type": "mountain"
+    },
+    {
+      "from": "Vic",
+      "to": "Sort",
+      "distance": 185800,
+      "duration": 10581,
+      "toll_fee_eur": 1.5,
+      "risk": "high",
+      "road_type": "mountain"
+    },
+    {
+      "from": "Vic",
+      "to": "Reus",
+      "distance": 169261,
+      "duration": 6791,
+      "toll_fee_eur": 3.2,
+      "risk": "medium",
+      "road_type": "highway"
+    },
+    {
+      "from": "Vic",
+      "to": "Blanes",
+      "distance": 80387,
+      "duration": 3850,
+      "toll_fee_eur": 2.75,
+      "risk": "medium",
+      "road_type": "coastal"
+    },
+    {
+      "from": "Palamós",
+      "to": "Barcelona",
+      "distance": 120125,
+      "duration": 5267,
+      "toll_fee_eur": 6.2,
+      "risk": "medium",
+      "road_type": "coastal"
+    },
+    {
+      "from": "Palamós",
+      "to": "Granollers",
+      "distance": 89555,
+      "duration": 3921,
+      "toll_fee_eur": 2.75,
+      "risk": "medium",
+      "road_type": "coastal"
+    },
+    {
+      "from": "Palamós",
+      "to": "Mataró",
+      "distance": 87625,
+      "duration": 4127,
+      "toll_fee_eur": 2.75,
+      "risk": "medium",
+      "road_type": "coastal"
+    },
+    {
+      "from": "Palamós",
+      "to": "Vic",
+      "distance": 103636,
+      "duration": 4447,
+      "toll_fee_eur": 2.75,
+      "risk": "medium",
+      "road_type": "coastal"
+    },
+    {
+      "from": "Palamós",
+      "to": "Blanes",
+      "distance": 58079,
+      "duration": 2863,
+      "toll_fee_eur": 2.75,
+      "risk": "low",
+      "road_type": "coastal"
+    },
+    {
+      "from": "Tremp",
+      "to": "Barcelona",
+      "distance": 187452,
+      "duration": 8612,
+      "toll_fee_eur": 1.5,
+      "risk": "high",
+      "road_type": "mountain"
+    },
+    {
+      "from": "Tremp",
+      "to": "Granollers",
+      "distance": 192299,
+      "duration": 8822,
+      "toll_fee_eur": 1.5,
+      "risk": "high",
+      "road_type": "mountain"
+    },
+    {
+      "from": "Tremp",
+      "to": "Vic",
+      "distance": 171401,
+      "duration": 7853,
+      "toll_fee_eur": 1.5,
+      "risk": "high",
+      "road_type": "mountain"
+    },
+    {
+      "from": "Tremp",
+      "to": "Sort",
+      "distance": 52678,
+      "duration": 3540,
+      "toll_fee_eur": 0.0,
+      "risk": "medium",
+      "road_type": "regional"
+    },
+    {
+      "from": "Tremp",
+      "to": "Reus",
+      "distance": 150173,
+      "duration": 7718,
+      "toll_fee_eur": 1.5,
+      "risk": "high",
+      "road_type": "mountain"
+    },
+    {
+      "from": "Sort",
+      "to": "Barcelona",
+      "distance": 239923,
+      "duration": 12039,
+      "toll_fee_eur": 1.5,
+      "risk": "high",
+      "road_type": "mountain"
+    },
+    {
+      "from": "Sort",
+      "to": "Granollers",
+      "distance": 241999,
+      "duration": 12227,
+      "toll_fee_eur": 1.5,
+      "risk": "high",
+      "road_type": "mountain"
+    },
+    {
+      "from": "Sort",
+      "to": "Vic",
+      "distance": 185155,
+      "duration": 10511,
+      "toll_fee_eur": 1.5,
+      "risk": "high",
+      "road_type": "mountain"
+    },
+    {
+      "from": "Sort",
+      "to": "Tremp",
+      "distance": 52618,
+      "duration": 3484,
+      "toll_fee_eur": 0.0,
+      "risk": "medium",
+      "road_type": "regional"
+    },
+    {
+      "from": "Sort",
+      "to": "Reus",
+      "distance": 202644,
+      "duration": 11145,
+      "toll_fee_eur": 1.5,
+      "risk": "high",
+      "road_type": "mountain"
+    },
+    {
+      "from": "Sort",
+      "to": "Blanes",
+      "distance": 267765,
+      "duration": 13731,
+      "toll_fee_eur": 1.5,
+      "risk": "high",
+      "road_type": "mountain"
+    },
+    {
+      "from": "Reus",
+      "to": "Barcelona",
+      "distance": 109430,
+      "duration": 4799,
+      "toll_fee_eur": 3.2,
+      "risk": "low",
+      "road_type": "highway"
+    },
+    {
+      "from": "Reus",
+      "to": "Granollers",
+      "distance": 132315,
+      "duration": 5329,
+      "toll_fee_eur": 3.2,
+      "risk": "low",
+      "road_type": "highway"
+    },
+    {
+      "from": "Reus",
+      "to": "Vic",
+      "distance": 171119,
+      "duration": 6825,
+      "toll_fee_eur": 3.2,
+      "risk": "medium",
+      "road_type": "highway"
+    },
+    {
+      "from": "Reus",
+      "to": "Tremp",
+      "distance": 154812,
+      "duration": 7872,
+      "toll_fee_eur": 1.5,
+      "risk": "high",
+      "road_type": "mountain"
+    },
+    {
+      "from": "Reus",
+      "to": "Sort",
+      "distance": 207303,
+      "duration": 11322,
+      "toll_fee_eur": 1.5,
+      "risk": "high",
+      "road_type": "mountain"
+    },
+    {
+      "from": "Reus",
+      "to": "Blanes",
+      "distance": 179617,
+      "duration": 7436,
+      "toll_fee_eur": 2.75,
+      "risk": "medium",
+      "road_type": "coastal"
+    },
+    {
+      "from": "Blanes",
+      "to": "Barcelona",
+      "distance": 72777,
+      "duration": 3630,
+      "toll_fee_eur": 4.5,
+      "risk": "medium",
+      "road_type": "coastal"
+    },
+    {
+      "from": "Blanes",
+      "to": "Granollers",
+      "distance": 54495,
+      "duration": 2738,
+      "toll_fee_eur": 2.75,
+      "risk": "low",
+      "road_type": "coastal"
+    },
+    {
+      "from": "Blanes",
+      "to": "L'Hospitalet de Llobregat",
+      "distance": 79343,
+      "duration": 3904,
+      "toll_fee_eur": 2.75,
+      "risk": "medium",
+      "road_type": "coastal"
+    },
+    {
+      "from": "Blanes",
+      "to": "Mataró",
+      "distance": 39354,
+      "duration": 2264,
+      "toll_fee_eur": 0.0,
+      "risk": "low",
+      "road_type": "coastal"
+    },
+    {
+      "from": "Blanes",
+      "to": "Vic",
+      "distance": 79606,
+      "duration": 3812,
+      "toll_fee_eur": 2.75,
+      "risk": "medium",
+      "road_type": "coastal"
+    },
+    {
+      "from": "Blanes",
+      "to": "Palamós",
+      "distance": 56963,
+      "duration": 2798,
+      "toll_fee_eur": 2.75,
+      "risk": "low",
+      "road_type": "coastal"
+    },
+    {
+      "from": "Barcelona",
+      "to": "Girona",
+      "distance": 102000,
+      "duration": 4800,
+      "toll_fee_eur": 6.2,
+      "risk": "low",
+      "road_type": "highway"
+    },
+    {
+      "from": "Girona",
+      "to": "Barcelona",
+      "distance": 103530,
+      "duration": 4704,
+      "toll_fee_eur": 6.2,
+      "risk": "low",
+      "road_type": "highway"
+    },
+    {
+      "from": "Barcelona",
+      "to": "Sabadell",
+      "distance": 27300,
+      "duration": 2100,
+      "toll_fee_eur": 0.0,
+      "risk": "low",
+      "road_type": "urban"
+    },
+    {
+      "from": "Sabadell",
+      "to": "Barcelona",
+      "distance": 27709,
+      "duration": 2058,
+      "toll_fee_eur": 0.0,
+      "risk": "low",
+      "road_type": "urban"
+    },
+    {
+      "from": "Barcelona",
+      "to": "Terrassa",
+      "distance": 34200,
+      "duration": 2300,
+      "toll_fee_eur": 0.0,
+      "risk": "low",
+      "road_type": "urban"
+    },
+    {
+      "from": "Terrassa",
+      "to": "Barcelona",
+      "distance": 34713,
+      "duration": 2254,
+      "toll_fee_eur": 0.0,
+      "risk": "low",
+      "road_type": "urban"
+    },
+    {
+      "from": "Barcelona",
+      "to": "Tarragona",
+      "distance": 98000,
+      "duration": 4800,
+      "toll_fee_eur": 3.2,
+      "risk": "medium",
+      "road_type": "coastal"
+    },
+    {
+      "from": "Tarragona",
+      "to": "Barcelona",
+      "distance": 99470,
+      "duration": 4704,
+      "toll_fee_eur": 3.2,
+      "risk": "medium",
+      "road_type": "coastal"
+    },
+    {
+      "from": "Barcelona",
+      "to": "Lleida",
+      "distance": 160000,
+      "duration": 7200,
+      "toll_fee_eur": 3.2,
+      "risk": "medium",
+      "road_type": "highway"
+    },
+    {
+      "from": "Lleida",
+      "to": "Barcelona",
+      "distance": 162400,
+      "duration": 7056,
+      "toll_fee_eur": 3.2,
+      "risk": "medium",
+      "road_type": "highway"
+    },
+    {
+      "from": "Barcelona",
+      "to": "Manresa",
+      "distance": 65000,
+      "duration": 3900,
+      "toll_fee_eur": 0.0,
+      "risk": "low",
+      "road_type": "regional"
+    },
+    {
+      "from": "Manresa",
+      "to": "Barcelona",
+      "distance": 65975,
+      "duration": 3822,
+      "toll_fee_eur": 0.0,
+      "risk": "low",
+      "road_type": "regional"
+    },
+    {
+      "from": "Sabadell",
+      "to": "Terrassa",
+      "distance": 10900,
+      "duration": 950,
+      "toll_fee_eur": 0.0,
+      "risk": "low",
+      "road_type": "urban"
+    },
+    {
+      "from": "Terrassa",
+      "to": "Sabadell",
+      "distance": 11063,
+      "duration": 988,
+      "toll_fee_eur": 0.0,
+      "risk": "low",
+      "road_type": "urban"
+    },
+    {
+      "from": "Sabadell",
+      "to": "Granollers",
+      "distance": 27000,
+      "duration": 2100,
+      "toll_fee_eur": 0.0,
+      "risk": "low",
+      "road_type": "urban"
+    },
+    {
+      "from": "Granollers",
+      "to": "Sabadell",
+      "distance": 27405,
+      "duration": 2058,
+      "toll_fee_eur": 0.0,
+      "risk": "low",
+      "road_type": "urban"
+    },
+    {
+      "from": "Sabadell",
+      "to": "Manresa",
+      "distance": 45500,
+      "duration": 2700,
+      "toll_fee_eur": 0.0,
+      "risk": "low",
+      "road_type": "regional"
+    },
+    {
+      "from": "Manresa",
+      "to": "Sabadell",
+      "distance": 46182,
+      "duration": 2646,
+      "toll_fee_eur": 0.0,
+      "risk": "low",
+      "road_type": "regional"
+    },
+    {
+      "from": "Terrassa",
+      "to": "Manresa",
+      "distance": 40500,
+      "duration": 2500,
+      "toll_fee_eur": 0.0,
+      "risk": "low",
+      "road_type": "regional"
+    },
+    {
+      "from": "Manresa",
+      "to": "Terrassa",
+      "distance": 41107,
+      "duration": 2450,
+      "toll_fee_eur": 0.0,
+      "risk": "low",
+      "road_type": "regional"
+    },
+    {
+      "from": "Terrassa",
+      "to": "Igualada",
+      "distance": 49000,
+      "duration": 3100,
+      "toll_fee_eur": 0.0,
+      "risk": "low",
+      "road_type": "regional"
+    },
+    {
+      "from": "Igualada",
+      "to": "Terrassa",
+      "distance": 49735,
+      "duration": 3038,
+      "toll_fee_eur": 0.0,
+      "risk": "low",
+      "road_type": "regional"
+    },
+    {
+      "from": "Manresa",
+      "to": "Vic",
+      "distance": 52700,
+      "duration": 3100,
+      "toll_fee_eur": 0.0,
+      "risk": "low",
+      "road_type": "regional"
+    },
+    {
+      "from": "Vic",
+      "to": "Manresa",
+      "distance": 53490,
+      "duration": 3038,
+      "toll_fee_eur": 0.0,
+      "risk": "low",
+      "road_type": "regional"
+    },
+    {
+      "from": "Manresa",
+      "to": "Igualada",
+      "distance": 39000,
+      "duration": 2700,
+      "toll_fee_eur": 0.0,
+      "risk": "low",
+      "road_type": "regional"
+    },
+    {
+      "from": "Igualada",
+      "to": "Manresa",
+      "distance": 39585,
+      "duration": 2646,
+      "toll_fee_eur": 0.0,
+      "risk": "low",
+      "road_type": "regional"
+    },
+    {
+      "from": "Manresa",
+      "to": "Berga",
+      "distance": 50000,
+      "duration": 3100,
+      "toll_fee_eur": 0.0,
+      "risk": "medium",
+      "road_type": "regional"
+    },
+    {
+      "from": "Berga",
+      "to": "Manresa",
+      "distance": 50750,
+      "duration": 3038,
+      "toll_fee_eur": 0.0,
+      "risk": "medium",
+      "road_type": "regional"
+    },
+    {
+      "from": "Igualada",
+      "to": "Barcelona",
+      "distance": 67000,
+      "duration": 3900,
+      "toll_fee_eur": 0.0,
+      "risk": "low",
+      "road_type": "regional"
+    },
+    {
+      "from": "Barcelona",
+      "to": "Igualada",
+      "distance": 68005,
+      "duration": 3822,
+      "toll_fee_eur": 0.0,
+      "risk": "low",
+      "road_type": "regional"
+    },
+    {
+      "from": "Igualada",
+      "to": "Tarragona",
+      "distance": 65000,
+      "duration": 3600,
+      "toll_fee_eur": 0.0,
+      "risk": "low",
+      "road_type": "coastal"
+    },
+    {
+      "from": "Tarragona",
+      "to": "Igualada",
+      "distance": 65975,
+      "duration": 3528,
+      "toll_fee_eur": 0.0,
+      "risk": "low",
+      "road_type": "coastal"
+    },
+    {
+      "from": "Igualada",
+      "to": "Lleida",
+      "distance": 105000,
+      "duration": 5400,
+      "toll_fee_eur": 3.2,
+      "risk": "low",
+      "road_type": "highway"
+    },
+    {
+      "from": "Lleida",
+      "to": "Igualada",
+      "distance": 106575,
+      "duration": 5292,
+      "toll_fee_eur": 3.2,
+      "risk": "low",
+      "road_type": "highway"
+    },
+    {
+      "from": "Tarragona",
+      "to": "Reus",
+      "distance": 15000,
+      "duration": 1000,
+      "toll_fee_eur": 0.0,
+      "risk": "low",
+      "road_type": "coastal"
+    },
+    {
+      "from": "Reus",
+      "to": "Tarragona",
+      "distance": 15225,
+      "duration": 1040,
+      "toll_fee_eur": 0.0,
+      "risk": "low",
+      "road_type": "coastal"
+    },
+    {
+      "from": "Tarragona",
+      "to": "Tortosa",
+      "distance": 89000,
+      "duration": 4300,
+      "toll_fee_eur": 3.2,
+      "risk": "medium",
+      "road_type": "coastal"
+    },
+    {
+      "from": "Tortosa",
+      "to": "Tarragona",
+      "distance": 90335,
+      "duration": 4214,
+      "toll_fee_eur": 3.2,
+      "risk": "medium",
+      "road_type": "coastal"
+    },
+    {
+      "from": "Reus",
+      "to": "Tortosa",
+      "distance": 92000,
+      "duration": 4600,
+      "toll_fee_eur": 3.2,
+      "risk": "medium",
+      "road_type": "coastal"
+    },
+    {
+      "from": "Tortosa",
+      "to": "Reus",
+      "distance": 93380,
+      "duration": 4508,
+      "toll_fee_eur": 3.2,
+      "risk": "medium",
+      "road_type": "coastal"
+    },
+    {
+      "from": "Reus",
+      "to": "Lleida",
+      "distance": 88000,
+      "duration": 4500,
+      "toll_fee_eur": 3.2,
+      "risk": "low",
+      "road_type": "highway"
+    },
+    {
+      "from": "Lleida",
+      "to": "Reus",
+      "distance": 89320,
+      "duration": 4410,
+      "toll_fee_eur": 3.2,
+      "risk": "low",
+      "road_type": "highway"
+    },
+    {
+      "from": "Tortosa",
+      "to": "Lleida",
+      "distance": 105000,
+      "duration": 5200,
+      "toll_fee_eur": 3.2,
+      "risk": "medium",
+      "road_type": "coastal"
+    },
+    {
+      "from": "Lleida",
+      "to": "Tortosa",
+      "distance": 106575,
+      "duration": 5096,
+      "toll_fee_eur": 3.2,
+      "risk": "medium",
+      "road_type": "coastal"
+    },
+    {
+      "from": "Lleida",
+      "to": "Tremp",
+      "distance": 88000,
+      "duration": 5100,
+      "toll_fee_eur": 1.5,
+      "risk": "high",
+      "road_type": "mountain"
+    },
+    {
+      "from": "Tremp",
+      "to": "Lleida",
+      "distance": 89320,
+      "duration": 4998,
+      "toll_fee_eur": 1.5,
+      "risk": "high",
+      "road_type": "mountain"
+    },
+    {
+      "from": "Lleida",
+      "to": "Sort",
+      "distance": 142000,
+      "duration": 7800,
+      "toll_fee_eur": 1.5,
+      "risk": "high",
+      "road_type": "mountain"
+    },
+    {
+      "from": "Sort",
+      "to": "Lleida",
+      "distance": 144130,
+      "duration": 7644,
+      "toll_fee_eur": 1.5,
+      "risk": "high",
+      "road_type": "mountain"
+    },
+    {
+      "from": "Lleida",
+      "to": "La Seu d'Urgell",
+      "distance": 135000,
+      "duration": 7200,
+      "toll_fee_eur": 1.5,
+      "risk": "high",
+      "road_type": "mountain"
+    },
+    {
+      "from": "La Seu d'Urgell",
+      "to": "Lleida",
+      "distance": 137025,
+      "duration": 7056,
+      "toll_fee_eur": 1.5,
+      "risk": "high",
+      "road_type": "mountain"
+    },
+    {
+      "from": "Girona",
+      "to": "Blanes",
+      "distance": 41000,
+      "duration": 2100,
+      "toll_fee_eur": 0.0,
+      "risk": "low",
+      "road_type": "coastal"
+    },
+    {
+      "from": "Blanes",
+      "to": "Girona",
+      "distance": 41615,
+      "duration": 2058,
+      "toll_fee_eur": 0.0,
+      "risk": "low",
+      "road_type": "coastal"
+    },
+    {
+      "from": "Girona",
+      "to": "Palamós",
+      "distance": 48000,
+      "duration": 2400,
+      "toll_fee_eur": 0.0,
+      "risk": "low",
+      "road_type": "coastal"
+    },
+    {
+      "from": "Palamós",
+      "to": "Girona",
+      "distance": 48720,
+      "duration": 2352,
+      "toll_fee_eur": 0.0,
+      "risk": "low",
+      "road_type": "coastal"
+    },
+    {
+      "from": "Girona",
+      "to": "Figueres",
+      "distance": 44000,
+      "duration": 2300,
+      "toll_fee_eur": 0.0,
+      "risk": "low",
+      "road_type": "regional"
+    },
+    {
+      "from": "Figueres",
+      "to": "Girona",
+      "distance": 44660,
+      "duration": 2254,
+      "toll_fee_eur": 0.0,
+      "risk": "low",
+      "road_type": "regional"
+    },
+    {
+      "from": "Girona",
+      "to": "Olot",
+      "distance": 55000,
+      "duration": 3300,
+      "toll_fee_eur": 0.0,
+      "risk": "medium",
+      "road_type": "regional"
+    },
+    {
+      "from": "Olot",
+      "to": "Girona",
+      "distance": 55825,
+      "duration": 3234,
+      "toll_fee_eur": 0.0,
+      "risk": "medium",
+      "road_type": "regional"
+    },
+    {
+      "from": "Girona",
+      "to": "Vic",
+      "distance": 69000,
+      "duration": 4200,
+      "toll_fee_eur": 0.0,
+      "risk": "low",
+      "road_type": "regional"
+    },
+    {
+      "from": "Vic",
+      "to": "Girona",
+      "distance": 70035,
+      "duration": 4116,
+      "toll_fee_eur": 0.0,
+      "risk": "low",
+      "road_type": "regional"
+    },
+    {
+      "from": "Figueres",
+      "to": "Palamós",
+      "distance": 60000,
+      "duration": 3300,
+      "toll_fee_eur": 2.75,
+      "risk": "low",
+      "road_type": "coastal"
+    },
+    {
+      "from": "Palamós",
+      "to": "Figueres",
+      "distance": 60900,
+      "duration": 3234,
+      "toll_fee_eur": 2.75,
+      "risk": "low",
+      "road_type": "coastal"
+    },
+    {
+      "from": "Figueres",
+      "to": "Olot",
+      "distance": 54000,
+      "duration": 3600,
+      "toll_fee_eur": 0.0,
+      "risk": "medium",
+      "road_type": "regional"
+    },
+    {
+      "from": "Olot",
+      "to": "Figueres",
+      "distance": 54810,
+      "duration": 3528,
+      "toll_fee_eur": 0.0,
+      "risk": "medium",
+      "road_type": "regional"
+    },
+    {
+      "from": "Figueres",
+      "to": "Barcelona",
+      "distance": 140000,
+      "duration": 6600,
+      "toll_fee_eur": 6.2,
+      "risk": "low",
+      "road_type": "highway"
+    },
+    {
+      "from": "Barcelona",
+      "to": "Figueres",
+      "distance": 142100,
+      "duration": 6468,
+      "toll_fee_eur": 6.2,
+      "risk": "medium",
+      "road_type": "highway"
+    },
+    {
+      "from": "Olot",
+      "to": "Vic",
+      "distance": 74000,
+      "duration": 4700,
+      "toll_fee_eur": 0.0,
+      "risk": "high",
+      "road_type": "mountain"
+    },
+    {
+      "from": "Vic",
+      "to": "Olot",
+      "distance": 75110,
+      "duration": 4606,
+      "toll_fee_eur": 0.0,
+      "risk": "high",
+      "road_type": "mountain"
+    },
+    {
+      "from": "Olot",
+      "to": "Berga",
+      "distance": 86000,
+      "duration": 5600,
+      "toll_fee_eur": 0.0,
+      "risk": "high",
+      "road_type": "mountain"
+    },
+    {
+      "from": "Berga",
+      "to": "Olot",
+      "distance": 87290,
+      "duration": 5488,
+      "toll_fee_eur": 0.0,
+      "risk": "high",
+      "road_type": "mountain"
+    },
+    {
+      "from": "Olot",
+      "to": "Manresa",
+      "distance": 93000,
+      "duration": 5600,
+      "toll_fee_eur": 0.0,
+      "risk": "high",
+      "road_type": "mountain"
+    },
+    {
+      "from": "Manresa",
+      "to": "Olot",
+      "distance": 94395,
+      "duration": 5488,
+      "toll_fee_eur": 0.0,
+      "risk": "high",
+      "road_type": "mountain"
+    },
+    {
+      "from": "Berga",
+      "to": "Vic",
+      "distance": 64000,
+      "duration": 3900,
+      "toll_fee_eur": 0.0,
+      "risk": "medium",
+      "road_type": "regional"
+    },
+    {
+      "from": "Vic",
+      "to": "Berga",
+      "distance": 64960,
+      "duration": 3822,
+      "toll_fee_eur": 0.0,
+      "risk": "medium",
+      "road_type": "regional"
+    },
+    {
+      "from": "Berga",
+      "to": "Sort",
+      "distance": 110000,
+      "duration": 7200,
+      "toll_fee_eur": 0.0,
+      "risk": "high",
+      "road_type": "mountain"
+    },
+    {
+      "from": "Sort",
+      "to": "Berga",
+      "distance": 111650,
+      "duration": 7056,
+      "toll_fee_eur": 0.0,
+      "risk": "high",
+      "road_type": "mountain"
+    },
+    {
+      "from": "Berga",
+      "to": "La Seu d'Urgell",
+      "distance": 82000,
+      "duration": 5200,
+      "toll_fee_eur": 0.0,
+      "risk": "high",
+      "road_type": "mountain"
+    },
+    {
+      "from": "La Seu d'Urgell",
+      "to": "Berga",
+      "distance": 83230,
+      "duration": 5096,
+      "toll_fee_eur": 0.0,
+      "risk": "high",
+      "road_type": "mountain"
+    },
+    {
+      "from": "La Seu d'Urgell",
+      "to": "Sort",
+      "distance": 52000,
+      "duration": 3800,
+      "toll_fee_eur": 0.0,
+      "risk": "medium",
+      "road_type": "regional"
+    },
+    {
+      "from": "Sort",
+      "to": "La Seu d'Urgell",
+      "distance": 52780,
+      "duration": 3724,
+      "toll_fee_eur": 0.0,
+      "risk": "medium",
+      "road_type": "regional"
+    },
+    {
+      "from": "La Seu d'Urgell",
+      "to": "Tremp",
+      "distance": 85000,
+      "duration": 5600,
+      "toll_fee_eur": 0.0,
+      "risk": "high",
+      "road_type": "mountain"
+    },
+    {
+      "from": "Tremp",
+      "to": "La Seu d'Urgell",
+      "distance": 86275,
+      "duration": 5488,
+      "toll_fee_eur": 0.0,
+      "risk": "high",
+      "road_type": "mountain"
+    },
+    {
+      "from": "La Seu d'Urgell",
+      "to": "Manresa",
+      "distance": 125000,
+      "duration": 7000,
+      "toll_fee_eur": 0.0,
+      "risk": "high",
+      "road_type": "mountain"
+    },
+    {
+      "from": "Manresa",
+      "to": "La Seu d'Urgell",
+      "distance": 126875,
+      "duration": 6860,
+      "toll_fee_eur": 0.0,
+      "risk": "high",
+      "road_type": "mountain"
+    }
+  ]
+}
